@@ -1,6 +1,6 @@
 {
     "require": {
-        "phpunit/phpunit": "6.0"
+        "phpunit/phpunit": "13.1.7"
     },
     "autoload": {
         "psr-4": {
